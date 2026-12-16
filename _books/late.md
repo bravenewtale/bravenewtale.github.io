@@ -10,7 +10,7 @@ links:
   알라딘:
   YES24:
   교보문고:
-  포스타입:
+  포스타입: https://posty.pe/pspj57lxc
   국립장애인도서관: https://www.nld.go.kr/home/dataDetailSojang.do?target=SJ&unicno=174923&searchWd=%EB%A9%8B%EC%A7%84%EB%8F%99%ED%99%94&reQuery=&click=&page=1&rows=10
 ---
 마음을 주는 것보다 몸을 내어주는 게 쉬운 여자, 서이현. 권도윤은 그런 제게 자꾸 마음을 달라고 했다.

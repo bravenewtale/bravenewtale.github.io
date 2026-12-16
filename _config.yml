@@ -8,7 +8,7 @@ timezone: Asia/Seoul
 
 # 화면 아래에 나오는 계정 링크
 social:
-  포스타입: https://postype.com/@bravenewtale
+  포스타입: https://www.postype.com/@bravenewtale?utm_source=link&utm_medium=social&utm_content=if_sh_wl&utm_campaign=channel
   X: https://x.com/bravenewtale
 
 # 작품은 _books 폴더의 파일 하나가 작품 하나다.

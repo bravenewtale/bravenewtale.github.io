@@ -80,7 +80,7 @@
 
 <footer>
   <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
-  <span class="social">{% for s in site.social %}<a href="{{ s[1] }}">{{ s[0] }}</a>{% endfor %}</span>
+  <span class="social">{% for s in site.social %}<a href="{{ s[1] | escape }}">{{ s[0] }}</a>{% endfor %}</span>
 </footer>
 </body>
 </html>
