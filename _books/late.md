@@ -7,9 +7,6 @@ links:
   카카오페이지 연재: https://link-page.kakao.com/open/content?series_id=71383127
   카카오페이지 단행본: https://link-page.kakao.com/open/content?series_id=71354850
   리디: https://link.ridi.com/eqj4na4
-  알라딘:
-  YES24:
-  교보문고:
   포스타입: https://posty.pe/pspj57lxc
   국립장애인도서관: https://www.nld.go.kr/home/dataDetailSojang.do?target=SJ&unicno=174923&searchWd=%EB%A9%8B%EC%A7%84%EB%8F%99%ED%99%94&reQuery=&click=&page=1&rows=10
 ---

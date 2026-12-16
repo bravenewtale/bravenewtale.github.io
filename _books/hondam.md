@@ -7,9 +7,6 @@ links:
   카카오페이지 연재: https://link-page.kakao.com/open/content?series_id=71763062
   카카오페이지 단행본: https://link-page.kakao.com/open/content?series_id=71763061
   리디:
-  알라딘:
-  YES24:
-  교보문고:
   포스타입: https://posty.pe/psua2dbtc
   국립장애인도서관:
 ---
