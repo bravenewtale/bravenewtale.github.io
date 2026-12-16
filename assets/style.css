@@ -50,7 +50,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
   .top { padding-block: 24px; }
   .top nav { gap: 36px; }
   .logo { width: 200px; }
-  .hero { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 48px; padding-block: 24px 72px; }
+  .hero { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 48px; padding-block: 24px 112px; }
   .hero div { text-align: right; }
   .press { font-size: 20px; }
   .hero h1 { font-size: 28px; }
