@@ -4,8 +4,9 @@ volumes: 전 3권
 released: 2026-10-02
 cover: late.jpg
 links:
-  카카오페이지:
-  리디:
+  카카오페이지 연재: https://page.kakao.com/content/71383127
+  카카오페이지 단행본: https://page.kakao.com/content/71354850
+  리디: https://ridibooks.com/books/805051995
   알라딘:
   YES24:
   교보문고:

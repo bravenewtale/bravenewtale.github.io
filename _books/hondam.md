@@ -4,7 +4,8 @@ volumes: 전 2권
 released: 2026-12-14
 cover: hondam.jpg
 links:
-  카카오페이지:
+  카카오페이지 연재: https://page.kakao.com/content/71763062
+  카카오페이지 단행본: https://page.kakao.com/content/71763061
   리디:
   알라딘:
   YES24:
