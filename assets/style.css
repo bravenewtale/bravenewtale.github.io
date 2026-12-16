@@ -1,9 +1,9 @@
-:root { color-scheme: light; --ink: #111; --sub: #666; --line: #ddd; --gutter: 20px; }
+:root { color-scheme: light; --ink: #111; --body: #333; --sub: #666; --line: #ddd; --gutter: 20px; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0 auto; max-width: 1280px; background: #fff; color: var(--ink); font: 16px/1.8 "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+body { margin: 0 auto; max-width: 1280px; background: #fff; color: var(--ink); font: 16px/1.8 "BNT Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
 h1, h2, p, ul { margin: 0; padding: 0; }
-h1, h2 { font-family: "Noto Serif KR", "AppleMyungjo", serif; font-weight: 400; }
+h1, h2 { font-family: "BNT Serif KR", "AppleMyungjo", serif; font-weight: 400; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 a:hover { color: var(--sub); }
@@ -12,14 +12,15 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .top { display: flex; justify-content: space-between; align-items: center; padding: 12px var(--gutter); }
 .top a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-.top nav { display: flex; gap: 20px; font-size: 15px; }
+.top nav { display: flex; gap: 20px; font-size: 15px; color: var(--sub); }
+.top nav a:hover, .social a:hover { color: var(--ink); }
 .name { font-size: 17px; font-weight: 500; }
 
 /* 로고 크기는 여기 width 만 바꾸면 된다 */
 .logo { width: 132px; }
 .hero { display: flex; flex-direction: column; gap: 20px; padding: 20px var(--gutter) 56px; }
-.press { font-family: "Noto Serif Display", serif; font-size: 20px; line-height: 1.5; }
-.hero h1 { font-size: 20px; line-height: 1.5; margin-top: 6px; }
+.press { font-family: "BNT Serif Display", serif; font-size: 17px; line-height: 1.5; color: var(--sub); }
+.hero h1 { font-size: 22px; line-height: 1.5; margin-top: 6px; }
 .hero h1 span { display: inline-block; }
 
 .works { display: flex; flex-direction: column; gap: 72px; padding: 0 var(--gutter) 72px; }
@@ -29,19 +30,20 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .info h2 { font-size: 28px; line-height: 1.3; }
 .info .meta { margin-top: 8px; }
 .blurb { max-width: 560px; }
-.blurb p + p { margin-top: 12px; }
+.blurb, .about p:not(.meta) { color: var(--body); }
+.blurb p + p { margin-top: 16px; }
 .stores { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; border-top: 1px solid var(--ink); font-size: 15px; line-height: 1.4; }
 .stores a { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; border-bottom: 1px solid var(--line); text-decoration: none; }
-.stores svg { flex: none; }
+.stores svg { flex: none; color: var(--sub); }
 
 .about { display: flex; flex-direction: column; gap: 32px; padding: 56px var(--gutter); border-top: 1px solid var(--ink); }
 .about h2 { font-size: 24px; line-height: 1.4; }
 #contact { margin-top: 40px; }
-.mail { display: inline-flex; align-items: center; min-height: 48px; font-family: "Noto Serif Display", serif; font-size: clamp(20px, 6.4vw, 25px); line-height: 1.3; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.mail { display: inline-flex; align-items: center; min-height: 48px; font-family: "BNT Serif Display", serif; font-size: clamp(20px, 6vw, 22px); line-height: 1.3; text-decoration-thickness: 1px; text-underline-offset: 6px; }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding: 16px var(--gutter) 32px; font-size: 14px; color: var(--sub); }
 .social { display: flex; gap: 24px; }
-.social a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); }
+.social a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (min-width: 800px) {
   :root { --gutter: clamp(32px, 5.6vw, 72px); }
@@ -50,15 +52,16 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
   .logo { width: 200px; }
   .hero { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 48px; padding-block: 24px 72px; }
   .hero div { text-align: right; }
-  .press, .hero h1 { font-size: 24px; }
+  .press { font-size: 20px; }
+  .hero h1 { font-size: 28px; }
   .works { gap: 112px; padding-bottom: 112px; }
   .works article, .about { flex-direction: row; align-items: flex-start; gap: clamp(40px, 5.6vw, 72px); }
   .cover, .about h2 { flex: none; width: 35%; max-width: 400px; }
   .info { flex: 1; gap: 28px; }
-  .info h2 { font-size: clamp(32px, 3.3vw, 42px); }
+  .info h2 { font-size: clamp(32px, 3.3vw, 40px); }
   .blurb, .about p:not(.meta) { font-size: 17px; }
   .about { padding-block: 88px; }
   .about h2 { font-size: 28px; }
-  .mail { font-size: clamp(28px, 3.6vw, 40px); }
+  .mail { font-size: 28px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
