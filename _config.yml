@@ -1,0 +1,20 @@
+title: 멋진동화
+title_en: Brave New Tale
+tagline: Boutique Fiction Press
+description: 알 만큼 알고도, 기대를 남겨두는 이야기. 로맨스 소설 출판사 멋진동화, Brave New Tale입니다.
+email: bravenewtale@gmail.com
+url: https://bravenewtale.github.io
+timezone: Asia/Seoul
+
+# 화면 아래에 나오는 계정 링크
+social:
+  포스타입: https://postype.com/@bravenewtale
+  X: https://x.com/bravenewtale
+
+# 작품은 _books 폴더의 파일 하나가 작품 하나다.
+collections:
+  books:
+    output: false
+
+exclude:
+  - README.md

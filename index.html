@@ -1,0 +1,86 @@
+---
+---
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} | {{ site.title_en }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="canonical" href="{{ site.url }}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:title" content="{{ site.title }} | {{ site.title_en }}">
+<meta property="og:description" content="{{ site.description | escape }}">
+<meta property="og:image" content="{{ site.url }}/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500&family=Noto+Serif+Display&family=Noto+Serif+KR:wght@400&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="/">{{ site.title }}</a>
+  <nav aria-label="메뉴">
+    <a href="#works">작품</a>
+    <a href="#about">소개</a>
+    <a href="#contact">연락처</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <img class="logo" src="/assets/logo.png" width="736" height="722" alt="{{ site.title_en }}">
+    <div>
+      <p class="press" lang="en">{{ site.tagline }}</p>
+      <h1>알 만큼 알고도, <span>기대를 남겨두는 이야기.</span></h1>
+    </div>
+  </section>
+
+  <section id="works" class="works" aria-label="작품">
+    {%- assign books = site.books | sort: "released" | reverse -%}
+    {%- for book in books %}
+    <article>
+      <img class="cover" src="/assets/covers/{{ book.cover }}" width="840" height="1200" alt="{{ book.title | escape }} 표지"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      <div class="info">
+        <div>
+          <h2>{{ book.title }}</h2>
+          <p class="meta">{{ book.volumes }}, {{ book.released | date: "%Y년 %-m월 %-d일" }} 출간</p>
+        </div>
+        <div class="blurb">{{ book.content | markdownify }}</div>
+        {%- capture stores -%}
+        {%- for link in book.links -%}{%- if link[1] %}
+          <li><a href="{{ link[1] | escape }}">{{ link[0] }}<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 9 9 3M4 3h5v5"/></svg></a></li>
+        {%- endif -%}{%- endfor -%}
+        {%- endcapture -%}
+        {%- if stores != "" %}
+        <ul class="stores" aria-label="{{ book.title | escape }} 보러 가기">{{ stores }}
+        </ul>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </section>
+</main>
+
+<section id="about" class="about">
+  <h2>출판사 소개</h2>
+  <div>
+    <p>현실에서는 없애버린 기대를 이야기로 씁니다.<br>멋진동화, Brave New Tale입니다.</p>
+    <div id="contact">
+      <p class="meta">출간, 제휴, 작품 문의</p>
+      <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+  <span class="social">{% for s in site.social %}<a href="{{ s[1] }}">{{ s[0] }}</a>{% endfor %}</span>
+</footer>
+</body>
+</html>
