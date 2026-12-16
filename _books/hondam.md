@@ -2,7 +2,7 @@
 title: 혼담 계획
 volumes: 전 2권
 released: 2026-12-14
-cover: hondam.jpg
+cover: hondam.webp
 links:
   카카오페이지 연재: https://link-page.kakao.com/open/content?series_id=71763062
   카카오페이지 단행본: https://link-page.kakao.com/open/content?series_id=71763061

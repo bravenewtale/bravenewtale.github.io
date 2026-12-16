@@ -6,7 +6,12 @@ https://bravenewtale.github.io
 
 ## 작품 추가
 
-1. 표지를 `assets/covers/`에 올립니다. JPG, 세로 1200px(비율 7:10) 정도면 됩니다.
+1. 표지를 가로 840px, 세로 1200px WebP로 줄여 `assets/covers/`에 올립니다. 원본 PNG나 JPG를 그대로 올리면 페이지가 느려집니다.
+
+   ```sh
+   cwebp -q 84 -m 6 -sharp_yuv -resize 840 1200 원본표지.png -o assets/covers/작품.webp
+   ```
+
 2. `_books/`에 파일을 하나 만듭니다. `hondam.md`를 복사해 고치는 편이 쉽습니다.
 
 ```yaml
@@ -14,7 +19,7 @@ https://bravenewtale.github.io
 title: 작품명
 volumes: 전 2권
 released: 2026-12-14
-cover: 표지파일.jpg
+cover: 표지파일.webp
 links:
   리디: https://...
   포스타입: https://...

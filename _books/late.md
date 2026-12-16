@@ -2,7 +2,7 @@
 title: 이 연애는 조금 늦게 시작됐다
 volumes: 전 3권
 released: 2026-10-02
-cover: late.jpg
+cover: late.webp
 links:
   카카오페이지 연재: https://link-page.kakao.com/open/content?series_id=71383127
   카카오페이지 단행본: https://link-page.kakao.com/open/content?series_id=71354850
